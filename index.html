@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adult Nursing I — منصة المذاكرة والامتحان التفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand" onclick="navigate('home')" role="button" tabindex="0">
+        <div class="brand-icon">🩺</div>
+        <div class="brand-text">
+          <div class="brand-title">Adult Nursing I</div>
+          <div class="brand-sub">تمريض بالغين 1 · جامعة المنيا</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-route="home" onclick="navigate('home')">🏠 الرئيسية</button>
+        <button class="nav-btn" data-route="topics" onclick="navigate('topics')">📚 الشرح (17)</button>
+        <button class="nav-btn" data-route="quiz" onclick="navigate('quiz')">📝 الامتحان (102)</button>
+        <button class="nav-btn" data-route="cheatsheet" onclick="navigate('cheatsheet')">⚡ لازم متنساش</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="themeToggle" title="تغيير الوضع (فاتح / داكن)" onclick="toggleTheme()">🌙</button>
+      </div>
+    </header>
+
+    <!-- Main Content Area (Only ONE page renders at a time!) -->
+    <main class="main-content" id="appRoot"></main>
+
+    <footer class="footer">
+      <span>Faculty of Nursing · Minia University · 2nd Year, 1st Semester (2025–2026)</span>
+      <span>•</span>
+      <span>بالتوفيق في الامتحان ❤️</span>
+    </footer>
+  </div>
+
+  <!-- Data Scripts -->
+  <script src="topics_data.js"></script>
+  <script src="quiz_data.js"></script>
+  <script src="cheatsheet_data.js"></script>
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
